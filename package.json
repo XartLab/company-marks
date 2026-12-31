@@ -1,0 +1,32 @@
+{
+  "name": "@xartlab/company-marks",
+  "version": "0.1.0",
+  "description": "Original round badges for listed companies: 88 industry objects, coloured by ticker, still or moving. No trademarks.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XartLab/company-marks.git"
+  },
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    },
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "src",
+    "svg"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
