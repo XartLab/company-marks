@@ -41,6 +41,10 @@ npm run check    # rules that can be measured
 npm run build    # svg/ and index.html
 ```
 
+## Cut a mark from lines
+
+`cut/` is a small drawing tool: draw a few lines and circles, it cuts a shape into numbered pieces, and you pick the pieces to keep and colour. Everything is a parameter. Steps are in `cut/SKILL.md`; it is not part of the npm package.
+
 ## Licence
 
 MIT.

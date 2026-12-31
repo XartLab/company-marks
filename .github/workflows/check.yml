@@ -18,3 +18,8 @@ jobs:
         run: |
           npm run build
           test -z "$(git status --porcelain)" || { git status --short; echo "Run npm run build and commit the result."; exit 1; }
+      - name: cut
+        working-directory: cut
+        run: |
+          npm ci
+          npm test

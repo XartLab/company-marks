@@ -1,0 +1,21 @@
+{
+  "name": "@xartlab/cut",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Draw a few lines and circles, cut a shape into pieces along them, keep the pieces you want. Parametric SVG.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./cut.mjs",
+  "bin": {
+    "cut": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "paper": "^0.17.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
